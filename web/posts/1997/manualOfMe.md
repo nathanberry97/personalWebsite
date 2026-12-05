@@ -3,14 +3,13 @@
 ## 1997-01-10
 
 ```
-Code monkey @ the GDS
+Code monkey @ GDS
 ```
 
 This page is intended for my work colleagues as a manual of me, so if you
 aren't a work colleague read on if you want to know my working habits...
-I'm currently working at the GDS as a Software Engineer on the GOV.UK Once
-program focusing on [FLEX](https://github.com/govuk-once/flex), as far as I can
-tell it was named solely for the use of the flex emoji.
+I'm currently working at GDS as a Software Engineer on the GOV.UK Connect
+program focusing on Mailbox.
 
 ### Conditions I like to work in
 
@@ -27,13 +26,13 @@ tell it was named solely for the use of the flex emoji.
 ### The hours I like to work
 
 ```
-* Tend to work between 09:00 - 17:00
+* Work between 09:00 - 17:00 Monday, Wednesday, Friday
 
-* Sometimes like to work between the hours 08:00 - 16:00
+* Work between 08:00 - 16:00 Tuesday, Thursday
 
 * I will be available between 09:00 - 16:00 all year round
 
-* I'm in the London office every Wednesday feel free to say hi
+* I'm in the London office every Tuesday and Thursday feel free to say hi
 ```
 
 ### The best ways to communicate with me
